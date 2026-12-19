@@ -1,0 +1,10 @@
+{
+  "name": "kurir",
+  "version": "0.2.1",
+  "description": "Your mail client is the agent: read, screen, answer and archive mail with Kurir on this computer. Needs a license from kurir.io.",
+  "author": { "name": "Kurir", "url": "https://kurir.io" },
+  "homepage": "https://kurir.io/agents/",
+  "mcpServers": {
+    "kurir": { "command": "${CLAUDE_PLUGIN_ROOT}/bin/kurir-mcp" }
+  }
+}

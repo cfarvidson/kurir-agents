@@ -1,0 +1,6 @@
+{
+  "name": "kurir",
+  "owner": { "name": "Kurir", "url": "https://kurir.io" },
+  "description": "Claude Code or Codex as your mail client, with Kurir on this computer.",
+  "plugins": [{ "name": "kurir", "source": "./kurir" }]
+}

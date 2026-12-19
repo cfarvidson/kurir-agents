@@ -1,0 +1,8 @@
+#!/bin/sh
+here=$(cd "$(dirname "$0")" && pwd)
+program="$here/$(uname -s)-$(uname -m)/kurir-mcp"
+if [ ! -x "$program" ]; then
+  echo "kurir-mcp: Kurir for agents has no version for $(uname -s) on $(uname -m)" >&2
+  exit 1
+fi
+exec "$program" "$@"
